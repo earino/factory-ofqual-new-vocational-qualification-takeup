@@ -1,0 +1,315 @@
+{
+  "artifact_version": "7b5c4c95e03c3200cd42e3637a085529e248537066894545349523e7349f3b65",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "bytes": 785,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/LICENSE-EVIDENCE.json",
+      "hf_path": "LICENSE-EVIDENCE.json",
+      "sha256": "bd4c11cddec77a5e87c0f44d2ca5688f33436c037721a3cfe641d0e557b2fefe"
+    },
+    "LICENSE.md": {
+      "bytes": 934,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/LICENSE.md",
+      "hf_path": "LICENSE.md",
+      "sha256": "af342126d04bdfdc8218ceea3359731091b9098202b61ced5818dece2c2a0438"
+    },
+    "README.md": {
+      "bytes": 5669,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/README.md",
+      "hf_path": "README.md",
+      "sha256": "c299ef64be2a7d57a1cb0eaf1bdc368fefd88df0c5447a3a2ebb0e3d3ed01025"
+    },
+    "SOURCES.json": {
+      "bytes": 1066,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/SOURCES.json",
+      "hf_path": "SOURCES.json",
+      "sha256": "b7254b8e126e9e15be5fdc97fa3b304c01d0b6502ae8f7178e4fffb0c4092859"
+    },
+    "evaluation.json": {
+      "bytes": 1798,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/evaluation.json",
+      "hf_path": "evaluation.json",
+      "sha256": "661c8436ec12f4914c0f760cd16db579c809f4cc4ba2c410e5b1be4c4755bc69"
+    },
+    "extract__meta.json": {
+      "bytes": 1589,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/extract__meta.json",
+      "hf_path": "extract/meta.json",
+      "sha256": "75a629e4f6be5bbbf33da6f8bca533e0f5803c02d96d1452a930dd2100fc7d40"
+    },
+    "extract__private__holdout.csv": {
+      "bytes": 456604,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/extract__private__holdout.csv",
+      "hf_path": "extract/private/holdout.csv",
+      "sha256": "a3eeed351544edea114406c17cc2c445a0910d9cff750a0108da6fdb2d639714"
+    },
+    "extract__public__eval.csv": {
+      "bytes": 439521,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/extract__public__eval.csv",
+      "hf_path": "extract/public/eval.csv",
+      "sha256": "ece7895b9b293e49c7ee5d9162e6e6a95338b696f63780676841ea99b6fd0077"
+    },
+    "extract__public__train.csv": {
+      "bytes": 2248170,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/extract__public__train.csv",
+      "hf_path": "extract/public/train.csv",
+      "sha256": "c34bec1739e39c798c8c470b2d0b0f07830f080402f4dec0692862ac971d2842"
+    },
+    "extract__quality.json": {
+      "bytes": 20336,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/extract__quality.json",
+      "hf_path": "extract/quality.json",
+      "sha256": "1fdf7629369c6ce6bd3d3162f7fbf4ce308361e331817b83096241e187af3d69"
+    },
+    "get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/get_dataset.py",
+      "hf_path": "get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "qualification.json": {
+      "bytes": 18072,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/qualification.json",
+      "hf_path": "qualification.json",
+      "sha256": "57d7f8d94d62e7f5c15ddf243e25c21057c3007d13344fb65188de1c38975edd"
+    },
+    "reproduction__LICENSE-CC0-1.0.txt": {
+      "bytes": 7048,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__LICENSE-CC0-1.0.txt",
+      "hf_path": "reproduction/LICENSE-CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "reproduction__LICENSE-MIT.txt": {
+      "bytes": 1124,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__LICENSE-MIT.txt",
+      "hf_path": "reproduction/LICENSE-MIT.txt",
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c"
+    },
+    "reproduction__artifact_scrub.py": {
+      "bytes": 11369,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__artifact_scrub.py",
+      "hf_path": "reproduction/artifact_scrub.py",
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68"
+    },
+    "reproduction__build.py": {
+      "bytes": 24362,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__build.py",
+      "hf_path": "reproduction/build.py",
+      "sha256": "2cf4e02b273525fa7045429c0e0c13905ed7d11d3dc0b0ecd1c694dbf52bee63"
+    },
+    "reproduction__construction.json": {
+      "bytes": 23514,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__construction.json",
+      "hf_path": "reproduction/construction.json",
+      "sha256": "2b7b10a8500448a03278bbc71b8962d5d3140006ae5a8cf7397c7cc5a3f775f4"
+    },
+    "reproduction__dataset_package.py": {
+      "bytes": 7927,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__dataset_package.py",
+      "hf_path": "reproduction/dataset_package.py",
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327"
+    },
+    "reproduction__dataset_run.py": {
+      "bytes": 12381,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__dataset_run.py",
+      "hf_path": "reproduction/dataset_run.py",
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57"
+    },
+    "reproduction__get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__get_dataset.py",
+      "hf_path": "reproduction/get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "reproduction__leakage_battery.py": {
+      "bytes": 17379,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__leakage_battery.py",
+      "hf_path": "reproduction/leakage_battery.py",
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3"
+    },
+    "reproduction__provenance.json": {
+      "bytes": 573,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__provenance.json",
+      "hf_path": "reproduction/provenance.json",
+      "sha256": "aecea323b69ef961b39ba755dd3ca4d0a0f517dfd2881e493fe8812f4bb57ea4"
+    },
+    "reproduction__qualify_dataset.py": {
+      "bytes": 66067,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__qualify_dataset.py",
+      "hf_path": "reproduction/qualify_dataset.py",
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b"
+    },
+    "reproduction__recovery_recipes.py": {
+      "bytes": 17609,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__recovery_recipes.py",
+      "hf_path": "reproduction/recovery_recipes.py",
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "reproduction__requirements.txt": {
+      "bytes": 160,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__requirements.txt",
+      "hf_path": "reproduction/requirements.txt",
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0"
+    },
+    "reproduction__source.json": {
+      "bytes": 16527,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__source.json",
+      "hf_path": "reproduction/source.json",
+      "sha256": "bd8ac22cf9a59cfe1e87b855b5ae3e38a5f9dbc1581ad07226d5954ab7d253d9"
+    },
+    "reproduction__source_io.py": {
+      "bytes": 5607,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__source_io.py",
+      "hf_path": "reproduction/source_io.py",
+      "sha256": "0c60eed4968cd342148efbaac7e4fa98f00708d8e6c14c0929928687b9af1ea3"
+    },
+    "reproduction__train.py": {
+      "bytes": 2500,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__train.py",
+      "hf_path": "reproduction/train.py",
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8"
+    },
+    "reproduction__validate.py": {
+      "bytes": 1277,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__validate.py",
+      "hf_path": "reproduction/validate.py",
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b"
+    },
+    "reproduction__validate.sh": {
+      "bytes": 482,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/reproduction__validate.sh",
+      "hf_path": "reproduction/validate.sh",
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d"
+    },
+    "source-checks.json": {
+      "bytes": 9224,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/source-checks.json",
+      "hf_path": "source-checks.json",
+      "sha256": "a4314ae6d720c87be6fc792cff50e0a6bd950eb8ae9dd9b1aec281a8c54ee73f"
+    },
+    "source-snapshot.tar.gz": {
+      "bytes": 1955473,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/source-snapshot.tar.gz",
+      "hf_path": "source-snapshot.tar.gz",
+      "sha256": "df799796e7657401ecc4f0b530e1a239dbf16303cf0e55694b3548c4ba6ead0c"
+    },
+    "verify_dataset.py": {
+      "bytes": 1276,
+      "download": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/download/v-23fe993b8e95d660/verify_dataset.py",
+      "hf_path": "verify_dataset.py",
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834"
+    }
+  },
+  "baseline": {
+    "metrics": {
+      "Validation calendar_identity auc": 0.5,
+      "Validation calendar_identity brier": 0.2507793149233019,
+      "Validation full_model auc": 0.6818146738647253,
+      "Validation full_model brier": 0.2640211893468642,
+      "Validation majority_prior auc": 0.5,
+      "Validation majority_prior brier": 0.2507793149233019
+    },
+    "scope": "Existing unmodified runner baseline on public validation only; no holdout scoring"
+  },
+  "configs": [],
+  "dataset": "ofqual-new-vocational-qualification-takeup",
+  "documents": [
+    [
+      "README.md",
+      "Loading and reproduction"
+    ],
+    [
+      "evaluation.json",
+      "Measured baseline"
+    ],
+    [
+      "LICENSE.md",
+      "Licence and attribution"
+    ]
+  ],
+  "domain": "Ofqual (Office of Qualifications and Examinations Regulation)",
+  "evaluation_use": "retrospective_research",
+  "github_repository": "earino/factory-ofqual-new-vocational-qualification-takeup",
+  "hf_repository": "earino/factory-ofqual-new-vocational-qualification-takeup",
+  "licenses": {
+    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "citation": "",
+    "code": "MIT",
+    "compilation_scope": "Our additional compilation rights only; upstream terms remain in force.",
+    "data_compilation": "CC0-1.0",
+    "source_data": "Open Government Licence v3.0 (OGL v3.0)"
+  },
+  "limitations": [
+    "Current-vintage snapshot: the file is a 2026 extract, and register attributes and recognition numbers may reflect later corrections or mergers. This is retrospective research and does not prove what was operationally available at each historical launch.",
+    "Multiple recognition numbers: the same qualification can appear under more than one recognition number. Grouping by qualification number and treating any row with an integer of 5 or more as positive can overstate or understate the milestone when awards are split across rows.",
+    "Censored counts: values below five are published only as 'Fewer than 5'. The target treats those as below five, so a qualification with two sub-five reporting lines could be classified negative even if its true total reached five.",
+    "No product-market covariates: the file lacks price, centre network, marketing spend, entry requirements, and predecessor-qualification links. The model is limited to register attributes known at launch.",
+    "Scope and geography: the dataset excludes GCSEs, AS and A levels, apprenticeship end-point assessments, and T Levels, and covers England only. Results do not generalise to those qualifications or to Wales, Scotland, or Northern Ireland.",
+    "Start-date quality: operational start dates are planned dates and may be revised. Using only complete post-start quarters avoids a partial first quarter, but late starts and later corrections can still shift the outcome window.",
+    "Licence limits: OGL v3.0 does not cover personal data or third-party rights. Any CC0 dedication applies only to the derived construction; upstream Ofqual data remains OGL v3.0 and requires attribution.",
+    "No metrics are claimed here. Target prevalence, split sizes, and class balance must be measured during construction, not assumed from this selection.",
+    "Current-vintage 2026.3 extract; there is no full-row historical availability ledger, training_label_timing is unverified, and launch-time feature availability is assumed.",
+    "Complete-case selection requires eight non-missing future quarterly counts, so eligibility is outcome-conditioned; late starts, revisions, and missing cells can change the population.",
+    "Multiple recognition-number rows are collapsed; a qualification can be positive through one retained row even if another recognition row is blank or negative.",
+    "Censoring: Fewer than 5 means 1-4, not zero. A qualification with multiple sub-five reporting lines could reach five in an unobserved total but be labelled negative.",
+    "No product-market covariates such as price, centre network, marketing spend, entry requirements, or predecessor links are present.",
+    "England scope; the publisher states GCSE, AS/A level, apprenticeship end-point assessments, and T Levels are excluded.",
+    "Operational Start Dates are planned and may be revised; the start quarter is excluded, but late starts and corrections can still shift the eight-quarter window.",
+    "No publication dates or known lag are supplied for the current vintage, so timing observations are empty and no historical forecasting claim is made.",
+    "No metrics, prevalence, or split sizes are asserted here; the controller measures them from the produced CSVs.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "post": {
+    "paragraphs": [
+      "Will a newly accredited vocational qualification reach a quarterly volume of at least five certificates within its first two years?",
+      "Population: Vocational and other qualifications regulated by Ofqual in England. The source population has an Operational Start Date from 2012-01-01 through 2024-09-30 and the frozen split policy writes only train starts 2012-01-01 through 2015-12-31, eval starts 2018-01-01 through 2019-12-31, and holdout starts 2022-01-01 through 2024-09-30; starts in 2016-2017 and 2020-2021 are excluded. Retain records with a non-missing Qualification Number, Qualification Type, Qualification Level, Sector Subject Area Code With Description, Sub Sector Subject Area Code With Description, and Recognition Number, and at least one recognition-number row whose eight post-start quarter cells are all non-missing. Collapse multiple retained recognition-number rows to one qualification-number observation. Rows with any blank or Not set in the eight outcome cells are excluded. The publisher states GCSE, AS/A level, apprenticeship end-point assessment, and T Level records are out of scope and not in the file; no additional title-pattern exclusion was applied because no publisher code list for those exclusions was supplied.",
+      "Target: Binary: 1 if any recognition-number row for the qualification reports an integer certificate count of 5 or more in any of the first eight complete calendar quarters after the quarter containing the operational start date; 0 if every such cell is '0' or 'Fewer than 5'. Rows with a blank in any of the eight cells are excluded.",
+      "Prediction time: At the qualification's Operational Start Date, the date Ofqual defines as when it first became available to learners. Only register attributes on that record are inputs; the quarter containing the start date is excluded from the outcome window, and future certificate counts and end dates are not features.",
+      "Splits: Fixed chronological boundaries by operational start date, frozen before any measurement: train 2012-01-01 to 2015-12-31; evaluation 2018-01-01 to 2019-12-31; holdout 2022-01-01 to 2024-09-30. Start dates in 2016-2017 and 2020-2021 are excluded so each split's eight-quarter outcome window ends before the next split begins: train outcomes through 2017 Q4, evaluation outcomes through 2021 Q4, and holdout outcomes through 2026 Q3. No random shuffling; all rows for a qualification number remain in one split.",
+      "Outcome horizon: The first eight complete calendar quarters (two years) after the quarter containing the operational start date.",
+      "Inputs: qualification_type: Ofqual qualification type, for example QCF, Occupational qualification, Vocationally-related qualification, or Other vocational qualification.; qualification_level: Ofqual level of the qualification, from Entry level through Level 8.; sector_subject_area: High-level sector subject area code and description, such as 03 Agriculture, horticulture and animal care.; sub_sector_subject_area: Sub-sector subject area code and description within the high-level sector subject area.; awarding_organisation: Composite awarding-organisation identity made from Recognition Number, Acronym, and Name. When a qualification has multiple retained recognition-number rows, use the lexicographically smallest Recognition Number row."
+    ],
+    "title": "Ofqual New Vocational Qualification Takeup"
+  },
+  "publication_commits": {
+    "github": "530e8542259ed199e7ec83ac33c32b45bf9f8b4c",
+    "huggingface": "829b4f7489b29e8a52d6e4b7817afbadda516d04"
+  },
+  "qualification": {
+    "gate_version": "1.6.1",
+    "result": "PASSED"
+  },
+  "record_sha256": "e8cade98c49dc1dc9a157c15d9480e76cea61ab1cd2961bf62da46df02fce748",
+  "release_date": "2026-12-11",
+  "release_schema": "factory-1",
+  "release_tag": "v-23fe993b8e95d660",
+  "schema_version": 1,
+  "site_revision": 1,
+  "source": {
+    "name": "Ofqual (Office of Qualifications and Examinations Regulation)",
+    "url": "https://assets.publishing.service.gov.uk/media/6a0dcf6d5c3c79da61662e3c/regulated-qualifications-dataset-Jan-2012-to-present-England-metadata.txt"
+  },
+  "splits": {
+    "eval": {
+      "rows": 2550
+    },
+    "holdout": {
+      "rows": 2616
+    },
+    "train": {
+      "rows": 13407
+    }
+  },
+  "summary": "Will a newly accredited vocational qualification reach a quarterly volume of at least five certificates within its first two years?",
+  "task_type": "binary-classification",
+  "title": "Ofqual New Vocational Qualification Takeup",
+  "urls": {
+    "catalog": "https://earino.github.io/dataset-factory-site/",
+    "github": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup",
+    "github_release": "https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/tag/v-23fe993b8e95d660",
+    "huggingface": "https://huggingface.co/datasets/earino/factory-ofqual-new-vocational-qualification-takeup",
+    "huggingface_version": "https://huggingface.co/datasets/earino/factory-ofqual-new-vocational-qualification-takeup/tree/v-23fe993b8e95d660",
+    "version": "https://earino.github.io/factory-ofqual-new-vocational-qualification-takeup/versions/v-23fe993b8e95d660/",
+    "website": "https://earino.github.io/factory-ofqual-new-vocational-qualification-takeup/"
+  }
+}

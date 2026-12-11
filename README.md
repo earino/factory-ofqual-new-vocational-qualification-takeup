@@ -15,6 +15,14 @@ configs:
     path: extract/private/holdout.csv
 ---
 
+<!-- dataset-factory:links -->
+**Dataset Factory · v-23fe993b8e95d660**
+
+[Dataset website](https://earino.github.io/factory-ofqual-new-vocational-qualification-takeup/versions/v-23fe993b8e95d660/) · [GitHub release](https://github.com/earino/factory-ofqual-new-vocational-qualification-takeup/releases/tag/v-23fe993b8e95d660) · [Hugging Face](https://huggingface.co/datasets/earino/factory-ofqual-new-vocational-qualification-takeup/tree/v-23fe993b8e95d660) · [Catalogue](https://earino.github.io/dataset-factory-site/)
+
+Artifact: 7b5c4c95e03c3200cd42e3637a085529e248537066894545349523e7349f3b65
+<!-- /dataset-factory:links -->
+
 # Will a newly accredited Ofqual vocational qualification reach at least five certificates in a quarter within its first two years?
 
 Will a newly accredited vocational qualification reach a quarterly volume of at least five certificates within its first two years?
