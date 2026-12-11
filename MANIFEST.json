@@ -1,0 +1,325 @@
+{
+  "schema": "factory-1",
+  "dataset": "ofqual-new-vocational-qualification-takeup",
+  "version": "v-23fe993b8e95d660",
+  "artifact_version": "7b5c4c95e03c3200cd42e3637a085529e248537066894545349523e7349f3b65",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "sha256": "bd4c11cddec77a5e87c0f44d2ca5688f33436c037721a3cfe641d0e557b2fefe",
+      "bytes": 785,
+      "asset_name": "LICENSE-EVIDENCE.json"
+    },
+    "LICENSE.md": {
+      "sha256": "af342126d04bdfdc8218ceea3359731091b9098202b61ced5818dece2c2a0438",
+      "bytes": 934,
+      "asset_name": "LICENSE.md"
+    },
+    "README.md": {
+      "sha256": "c299ef64be2a7d57a1cb0eaf1bdc368fefd88df0c5447a3a2ebb0e3d3ed01025",
+      "bytes": 5669,
+      "asset_name": "README.md"
+    },
+    "SOURCES.json": {
+      "sha256": "b7254b8e126e9e15be5fdc97fa3b304c01d0b6502ae8f7178e4fffb0c4092859",
+      "bytes": 1066,
+      "asset_name": "SOURCES.json"
+    },
+    "evaluation.json": {
+      "sha256": "661c8436ec12f4914c0f760cd16db579c809f4cc4ba2c410e5b1be4c4755bc69",
+      "bytes": 1798,
+      "asset_name": "evaluation.json"
+    },
+    "extract/meta.json": {
+      "sha256": "75a629e4f6be5bbbf33da6f8bca533e0f5803c02d96d1452a930dd2100fc7d40",
+      "bytes": 1589,
+      "asset_name": "extract__meta.json"
+    },
+    "extract/private/holdout.csv": {
+      "sha256": "a3eeed351544edea114406c17cc2c445a0910d9cff750a0108da6fdb2d639714",
+      "bytes": 456604,
+      "asset_name": "extract__private__holdout.csv"
+    },
+    "extract/public/eval.csv": {
+      "sha256": "ece7895b9b293e49c7ee5d9162e6e6a95338b696f63780676841ea99b6fd0077",
+      "bytes": 439521,
+      "asset_name": "extract__public__eval.csv"
+    },
+    "extract/public/train.csv": {
+      "sha256": "c34bec1739e39c798c8c470b2d0b0f07830f080402f4dec0692862ac971d2842",
+      "bytes": 2248170,
+      "asset_name": "extract__public__train.csv"
+    },
+    "extract/quality.json": {
+      "sha256": "1fdf7629369c6ce6bd3d3162f7fbf4ce308361e331817b83096241e187af3d69",
+      "bytes": 20336,
+      "asset_name": "extract__quality.json"
+    },
+    "get_dataset.py": {
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48",
+      "bytes": 3680,
+      "asset_name": "get_dataset.py"
+    },
+    "qualification.json": {
+      "sha256": "57d7f8d94d62e7f5c15ddf243e25c21057c3007d13344fb65188de1c38975edd",
+      "bytes": 18072,
+      "asset_name": "qualification.json"
+    },
+    "reproduction/LICENSE-CC0-1.0.txt": {
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048,
+      "asset_name": "reproduction__LICENSE-CC0-1.0.txt"
+    },
+    "reproduction/LICENSE-MIT.txt": {
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c",
+      "bytes": 1124,
+      "asset_name": "reproduction__LICENSE-MIT.txt"
+    },
+    "reproduction/artifact_scrub.py": {
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68",
+      "bytes": 11369,
+      "asset_name": "reproduction__artifact_scrub.py"
+    },
+    "reproduction/build.py": {
+      "sha256": "2cf4e02b273525fa7045429c0e0c13905ed7d11d3dc0b0ecd1c694dbf52bee63",
+      "bytes": 24362,
+      "asset_name": "reproduction__build.py"
+    },
+    "reproduction/construction.json": {
+      "sha256": "2b7b10a8500448a03278bbc71b8962d5d3140006ae5a8cf7397c7cc5a3f775f4",
+      "bytes": 23514,
+      "asset_name": "reproduction__construction.json"
+    },
+    "reproduction/dataset_package.py": {
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327",
+      "bytes": 7927,
+      "asset_name": "reproduction__dataset_package.py"
+    },
+    "reproduction/dataset_run.py": {
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57",
+      "bytes": 12381,
+      "asset_name": "reproduction__dataset_run.py"
+    },
+    "reproduction/get_dataset.py": {
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48",
+      "bytes": 3680,
+      "asset_name": "reproduction__get_dataset.py"
+    },
+    "reproduction/leakage_battery.py": {
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3",
+      "bytes": 17379,
+      "asset_name": "reproduction__leakage_battery.py"
+    },
+    "reproduction/provenance.json": {
+      "sha256": "aecea323b69ef961b39ba755dd3ca4d0a0f517dfd2881e493fe8812f4bb57ea4",
+      "bytes": 573,
+      "asset_name": "reproduction__provenance.json"
+    },
+    "reproduction/qualify_dataset.py": {
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b",
+      "bytes": 66067,
+      "asset_name": "reproduction__qualify_dataset.py"
+    },
+    "reproduction/recovery_recipes.py": {
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e",
+      "bytes": 17609,
+      "asset_name": "reproduction__recovery_recipes.py"
+    },
+    "reproduction/requirements.txt": {
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0",
+      "bytes": 160,
+      "asset_name": "reproduction__requirements.txt"
+    },
+    "reproduction/source.json": {
+      "sha256": "bd8ac22cf9a59cfe1e87b855b5ae3e38a5f9dbc1581ad07226d5954ab7d253d9",
+      "bytes": 16527,
+      "asset_name": "reproduction__source.json"
+    },
+    "reproduction/source_io.py": {
+      "sha256": "0c60eed4968cd342148efbaac7e4fa98f00708d8e6c14c0929928687b9af1ea3",
+      "bytes": 5607,
+      "asset_name": "reproduction__source_io.py"
+    },
+    "reproduction/train.py": {
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8",
+      "bytes": 2500,
+      "asset_name": "reproduction__train.py"
+    },
+    "reproduction/validate.py": {
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b",
+      "bytes": 1277,
+      "asset_name": "reproduction__validate.py"
+    },
+    "reproduction/validate.sh": {
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d",
+      "bytes": 482,
+      "asset_name": "reproduction__validate.sh"
+    },
+    "source-checks.json": {
+      "sha256": "a4314ae6d720c87be6fc792cff50e0a6bd950eb8ae9dd9b1aec281a8c54ee73f",
+      "bytes": 9224,
+      "asset_name": "source-checks.json"
+    },
+    "source-snapshot.tar.gz": {
+      "sha256": "df799796e7657401ecc4f0b530e1a239dbf16303cf0e55694b3548c4ba6ead0c",
+      "bytes": 1955473,
+      "asset_name": "source-snapshot.tar.gz"
+    },
+    "verify_dataset.py": {
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834",
+      "bytes": 1276,
+      "asset_name": "verify_dataset.py"
+    }
+  },
+  "source": {
+    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "citation": "",
+    "documentation_url": "https://assets.publishing.service.gov.uk/media/6a0dcf6d5c3c79da61662e3c/regulated-qualifications-dataset-Jan-2012-to-present-England-metadata.txt",
+    "license": "Open Government Licence v3.0 (OGL v3.0)",
+    "publisher": "Ofqual (Office of Qualifications and Examinations Regulation)",
+    "redistribution": true,
+    "terms_excerpt": "The Licensor grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information subject to the conditions below.",
+    "terms_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "urls": [
+      "https://assets.publishing.service.gov.uk/media/6afb1e079be17c68c69ca925/regulated-qualifications-dataset-Jan-2012-to-present-England.csv",
+      "https://www.gov.uk/government/statistical-data-sets/vocational-qualifications-dataset"
+    ]
+  },
+  "task": {
+    "decision_user": "An awarding organisation, training provider, or public funding analyst deciding whether to support or prioritise a newly launched vocational qualification.",
+    "features": [
+      {
+        "availability": "Present as Qualification Type in the current extract. The metadata defines it as a register attribute assigned by the awarding organisation; launch-time availability is assumed from the current vintage.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6a0dcf6d5c3c79da61662e3c/regulated-qualifications-dataset-Jan-2012-to-present-England-metadata.txt",
+        "meaning": "Ofqual qualification type, for example QCF, Occupational qualification, Vocationally-related qualification, or Other vocational qualification.",
+        "name": "qualification_type"
+      },
+      {
+        "availability": "Present as Qualification Level in the current extract. Launch-time availability is assumed from the current 2026.3 vintage; current-snapshot evidence is not a full historical availability ledger.",
+        "evidence_url": "https://www.gov.uk/csv-preview/6984ba697da3dc19896c7e2d/regulated-qualifications-dataset-Jan-2012-to-present-England.csv",
+        "meaning": "Ofqual level of the qualification, from Entry level through Level 8.",
+        "name": "qualification_level"
+      },
+      {
+        "availability": "Present as Sector Subject Area Code With Description in the current extract. Launch-time availability is assumed from the current vintage.",
+        "evidence_url": "https://www.gov.uk/csv-preview/6984ba697da3dc19896c7e2d/regulated-qualifications-dataset-Jan-2012-to-present-England.csv",
+        "meaning": "High-level sector subject area code and description, such as 03 Agriculture, horticulture and animal care.",
+        "name": "sector_subject_area"
+      },
+      {
+        "availability": "Present as Sub Sector Subject Area Code With Description in the current extract. Launch-time availability is assumed from the current vintage.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6a0dcf6d5c3c79da61662e3c/regulated-qualifications-dataset-Jan-2012-to-present-England-metadata.txt",
+        "meaning": "Sub-sector subject area code and description within the high-level sector subject area.",
+        "name": "sub_sector_subject_area"
+      },
+      {
+        "availability": "Recognition Number, Acronym, and Name are present in the current extract. The composite uses the lexicographically smallest retained Recognition Number row. Launch-time identity availability is assumed from the current 2026.3 vintage and is not proven by a full-row ledger.",
+        "evidence_url": "https://www.gov.uk/government/statistical-data-sets/vocational-qualifications-dataset",
+        "meaning": "Composite awarding-organisation identity made from Recognition Number, Acronym, and Name. When a qualification has multiple retained recognition-number rows, use the lexicographically smallest Recognition Number row.",
+        "name": "awarding_organisation"
+      }
+    ],
+    "outcome_horizon": "The first eight complete calendar quarters (two years) after the quarter containing the operational start date.",
+    "population": "Vocational and other qualifications regulated by Ofqual in England. The source population has an Operational Start Date from 2012-01-01 through 2024-09-30 and the frozen split policy writes only train starts 2012-01-01 through 2015-12-31, eval starts 2018-01-01 through 2019-12-31, and holdout starts 2022-01-01 through 2024-09-30; starts in 2016-2017 and 2020-2021 are excluded. Retain records with a non-missing Qualification Number, Qualification Type, Qualification Level, Sector Subject Area Code With Description, Sub Sector Subject Area Code With Description, and Recognition Number, and at least one recognition-number row whose eight post-start quarter cells are all non-missing. Collapse multiple retained recognition-number rows to one qualification-number observation. Rows with any blank or Not set in the eight outcome cells are excluded. The publisher states GCSE, AS/A level, apprenticeship end-point assessment, and T Level records are out of scope and not in the file; no additional title-pattern exclusion was applied because no publisher code list for those exclusions was supplied.",
+    "prediction_time": "At the qualification's Operational Start Date, the date Ofqual defines as when it first became available to learners. Only register attributes on that record are inputs; the quarter containing the start date is excluded from the outcome window, and future certificate counts and end dates are not features.",
+    "question": "Will a newly accredited vocational qualification reach a quarterly volume of at least five certificates within its first two years?",
+    "simple_references": "Majority class, always predicting the more common label; awarding-organisation identity; qualification-type and level base rates; sector and sub-sector base rates; and calendar or start-year controls. Persistence is not applicable because a brand-new qualification has no prior certificate history at the decision instant, and predecessor qualifications are not linked in this release.",
+    "split_policy": "Fixed chronological boundaries by operational start date, frozen before any measurement: train 2012-01-01 to 2015-12-31; evaluation 2018-01-01 to 2019-12-31; holdout 2022-01-01 to 2024-09-30. Start dates in 2016-2017 and 2020-2021 are excluded so each split's eight-quarter outcome window ends before the next split begins: train outcomes through 2017 Q4, evaluation outcomes through 2021 Q4, and holdout outcomes through 2026 Q3. No random shuffling; all rows for a qualification number remain in one split.",
+    "target": "Binary: 1 if any recognition-number row for the qualification reports an integer certificate count of 5 or more in any of the first eight complete calendar quarters after the quarter containing the operational start date; 0 if every such cell is '0' or 'Fewer than 5'. Rows with a blank in any of the eight cells are excluded.",
+    "usefulness": "The label is a future market-adoption milestone, not a copied register field: certificate counts and end dates are excluded from the inputs. It separates new qualifications that never reach a modest quarterly volume from those that do, using only design and provider attributes known at launch. That is useful for awarding organisations deciding whether to develop or support a qualification, and for funders or regulators prioritising market monitoring."
+  },
+  "rows": {
+    "train": 13407,
+    "eval": 2550,
+    "holdout": 2616
+  },
+  "evaluation_contract": {
+    "access": "isolated_rows",
+    "cross_row_audit": {
+      "auxiliary_files_review": "Only public/train.csv, public/eval.csv, and private/holdout.csv are written. No fixture labels, answer scaffolds, or auxiliary evaluation files are shipped.",
+      "probes": [],
+      "rationale": "One row per qualification number after collapsing retained recognition-number rows. No label-derived group rates are shipped. Group rates for eval and holdout are not constructed because scored labels, including matured earlier holdout labels, would leak the target when a later rate changes."
+    },
+    "feature_evidence": {
+      "awarding_organisation": {
+        "availability": "Recognition Number, Acronym, and Name are present in the current extract. The composite uses the lexicographically smallest retained Recognition Number row. Launch-time identity availability is assumed from the current 2026.3 vintage and is not proven by a full-row ledger.",
+        "source": "Observed CSV header for Recognition Number, Acronym, and Name, plus the Ofqual dataset page statement that a qualification can appear under multiple recognition numbers: https://www.gov.uk/government/statistical-data-sets/vocational-qualifications-dataset",
+        "status": "assumed"
+      },
+      "qualification_level": {
+        "availability": "Present as Qualification Level in the current extract. Launch-time availability is assumed from the current 2026.3 vintage; current-snapshot evidence is not a full historical availability ledger.",
+        "source": "Observed CSV header and CSV preview: https://www.gov.uk/csv-preview/6984ba697da3dc19896c7e2d/regulated-qualifications-dataset-Jan-2012-to-present-England.csv",
+        "status": "assumed"
+      },
+      "qualification_number": {
+        "availability": "Present as Qualification Number in the current extract. Current-snapshot evidence does not prove a full historical availability ledger.",
+        "source": "Observed CSV header and Ofqual dataset page: a qualification can appear under multiple recognition numbers. https://www.gov.uk/government/statistical-data-sets/vocational-qualifications-dataset",
+        "status": "assumed"
+      },
+      "qualification_type": {
+        "availability": "Present as Qualification Type in the current extract. The metadata defines it as a register attribute assigned by the awarding organisation; launch-time availability is assumed from the current vintage.",
+        "source": "Ofqual metadata: Qualification type is assigned on Ofqual's Register of Regulated Qualifications by the awarding organisation. https://assets.publishing.service.gov.uk/media/6a0dcf6d5c3c79da61662e3c/regulated-qualifications-dataset-Jan-2012-to-present-England-metadata.txt",
+        "status": "assumed"
+      },
+      "sector_subject_area": {
+        "availability": "Present as Sector Subject Area Code With Description in the current extract. Launch-time availability is assumed from the current vintage.",
+        "source": "Observed CSV header and CSV preview showing values such as 03 Agriculture, horticulture and animal care: https://www.gov.uk/csv-preview/6984ba697da3dc19896c7e2d/regulated-qualifications-dataset-Jan-2012-to-present-England.csv",
+        "status": "assumed"
+      },
+      "start_date": {
+        "availability": "Present as Operational Start Date in the current extract. The metadata defines it as the date first available to learners; current-snapshot evidence does not prove a full historical availability ledger.",
+        "source": "Ofqual metadata: The date when the qualification first became available to learners as it appears in Ofqual's Register of Regulated qualifications. https://assets.publishing.service.gov.uk/media/6a0dcf6d5c3c79da61662e3c/regulated-qualifications-dataset-Jan-2012-to-present-England-metadata.txt",
+        "status": "assumed"
+      },
+      "sub_sector_subject_area": {
+        "availability": "Present as Sub Sector Subject Area Code With Description in the current extract. Launch-time availability is assumed from the current vintage.",
+        "source": "Observed CSV header for Sub Sector Subject Area Code With Description: https://assets.publishing.service.gov.uk/media/6afb1e079be17c68c69ca925/regulated-qualifications-dataset-Jan-2012-to-present-England.csv",
+        "status": "assumed"
+      }
+    },
+    "limitations": [
+      "Current-vintage 2026.3 extract; there is no full-row historical availability ledger, training_label_timing is unverified, and launch-time feature availability is assumed.",
+      "Complete-case selection requires eight non-missing future quarterly counts, so eligibility is outcome-conditioned; late starts, revisions, and missing cells can change the population.",
+      "Multiple recognition-number rows are collapsed; a qualification can be positive through one retained row even if another recognition row is blank or negative.",
+      "Censoring: Fewer than 5 means 1-4, not zero. A qualification with multiple sub-five reporting lines could reach five in an unobserved total but be labelled negative.",
+      "No product-market covariates such as price, centre network, marketing spend, entry requirements, or predecessor links are present.",
+      "England scope; the publisher states GCSE, AS/A level, apprenticeship end-point assessments, and T Levels are excluded.",
+      "Operational Start Dates are planned and may be revised; the start quarter is excluded, but late starts and corrections can still shift the eight-quarter window.",
+      "No publication dates or known lag are supplied for the current vintage, so timing observations are empty and no historical forecasting claim is made.",
+      "No metrics, prevalence, or split sizes are asserted here; the controller measures them from the produced CSVs."
+    ],
+    "selection": {
+      "evidence": "Operational Start Date is recorded before the qualification is available. Eligibility additionally requires all eight post-start quarterly count cells to be non-missing; this is a retrospective complete-case restriction and is outcome-conditioned, not a deployment-time filter.",
+      "kind": "prediction_time"
+    },
+    "training_label_timing": "unverified",
+    "use": "retrospective_research",
+    "vintage": {
+      "evidence": "The published CSV is a current 2026.3 extract. Ofqual states the data may be revised; this does not establish historical operational availability.",
+      "kind": "current_snapshot"
+    }
+  },
+  "limitations": [
+    "Current-vintage snapshot: the file is a 2026 extract, and register attributes and recognition numbers may reflect later corrections or mergers. This is retrospective research and does not prove what was operationally available at each historical launch.",
+    "Multiple recognition numbers: the same qualification can appear under more than one recognition number. Grouping by qualification number and treating any row with an integer of 5 or more as positive can overstate or understate the milestone when awards are split across rows.",
+    "Censored counts: values below five are published only as 'Fewer than 5'. The target treats those as below five, so a qualification with two sub-five reporting lines could be classified negative even if its true total reached five.",
+    "No product-market covariates: the file lacks price, centre network, marketing spend, entry requirements, and predecessor-qualification links. The model is limited to register attributes known at launch.",
+    "Scope and geography: the dataset excludes GCSEs, AS and A levels, apprenticeship end-point assessments, and T Levels, and covers England only. Results do not generalise to those qualifications or to Wales, Scotland, or Northern Ireland.",
+    "Start-date quality: operational start dates are planned dates and may be revised. Using only complete post-start quarters avoids a partial first quarter, but late starts and later corrections can still shift the outcome window.",
+    "Licence limits: OGL v3.0 does not cover personal data or third-party rights. Any CC0 dedication applies only to the derived construction; upstream Ofqual data remains OGL v3.0 and requires attribution.",
+    "No metrics are claimed here. Target prevalence, split sizes, and class balance must be measured during construction, not assumed from this selection.",
+    "Current-vintage 2026.3 extract; there is no full-row historical availability ledger, training_label_timing is unverified, and launch-time feature availability is assumed.",
+    "Complete-case selection requires eight non-missing future quarterly counts, so eligibility is outcome-conditioned; late starts, revisions, and missing cells can change the population.",
+    "Multiple recognition-number rows are collapsed; a qualification can be positive through one retained row even if another recognition row is blank or negative.",
+    "Censoring: Fewer than 5 means 1-4, not zero. A qualification with multiple sub-five reporting lines could reach five in an unobserved total but be labelled negative.",
+    "No product-market covariates such as price, centre network, marketing spend, entry requirements, or predecessor links are present.",
+    "England scope; the publisher states GCSE, AS/A level, apprenticeship end-point assessments, and T Levels are excluded.",
+    "Operational Start Dates are planned and may be revised; the start quarter is excluded, but late starts and corrections can still shift the eight-quarter window.",
+    "No publication dates or known lag are supplied for the current vintage, so timing observations are empty and no historical forecasting claim is made.",
+    "No metrics, prevalence, or split sizes are asserted here; the controller measures them from the produced CSVs.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "qualification": {
+    "gate_version": "1.6.1",
+    "ok": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "terms_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "terms_sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5",
+  "documentation_url": "https://assets.publishing.service.gov.uk/media/6a0dcf6d5c3c79da61662e3c/regulated-qualifications-dataset-Jan-2012-to-present-England-metadata.txt",
+  "documentation_sha256": "5cfebe79b3304ed2b725bf5ce504f19b8fcafa2f4594f87ee4b053dd0948cd4a",
+  "quoted_excerpt": "The Licensor grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information subject to the conditions below.",
+  "excerpt_found": true,
+  "excerpt_match": "contiguous",
+  "scope": "Captured publisher bytes and quote presence; semantic applicability reviewed separately"
+}

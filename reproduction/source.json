@@ -1,0 +1,141 @@
+{
+  "construction": {
+    "access_recipe": "Download the CSV from the assets.publishing.service.gov.uk URL. Read it with pandas.read_csv. Keep the 13 metadata columns and melt the quarter columns to long format. Convert '0' to 0, 'Fewer than 5' to 0 for this >=5 target, integers with commas to int, and blanks to missing. Group by Qualification Number. For each qualification, use the first eight complete quarters after the quarter of Operational Start Date. Label equals 1 if any recognition-number row has an integer of 5 or more in any of those quarters; 0 if all are 0 or 'Fewer than 5'. Use the lexicographically smallest Recognition Number row for the awarding-organisation feature. Write train, evaluation, and holdout CSVs with qualification_number, the five features, start_date, and target. Exclude every certificate column and all end dates from the feature matrix.",
+    "expected_size": "22.1 MB CSV; 72 columns (13 metadata plus 59 quarterly columns from 2012 Q1 to 2026 Q3). Row count is not stated on the page; estimated at roughly 40,000-50,000 qualification-recognition rows, and roughly 20,000-30,000 qualification-number rows after the 2012-2024 Q3 start filter. Exact counts and label prevalence must be computed, not assumed.",
+    "format": "Wide CSV: 13 metadata columns plus one column per calendar quarter, named YYYY.Q such as 2026.3; UTF-8, comma-separated, 22.1 MB.",
+    "source_examples": "Observed header: Recognition Number, Acronym, Name, Qualification Number, Title, Qualification Type, Qualification Level, Sector Subject Area Code With Description, Sub Sector Subject Area Code With Description, Operational Start Date, Operational End Date, Certification End Date, Country Name, 2026.3, 2026.2, and further quarter columns. Observed values: Other vocational qualification; Vocationally-related qualification; Occupational qualification; QCF; Level 2; Level 3; Entry level; 03 Agriculture, horticulture and animal care; 2025-09-01 22:59:59.0000000; Not set; 65; 45; 0; Fewer than 5. Duplicate example: qualification 601/3036/2 appears under RN5217 and RN6142, so grouping by qualification number is required."
+  },
+  "dataset_id": "ofqual-new-vocational-qualification-takeup",
+  "evidence": [
+    {
+      "claim": "The dataset covers quarterly certificate counts for regulated vocational and other qualifications in England from 2012 onward.",
+      "quote": "This dataset covers the quarterly number of certificates issued in England from 2012 onwards for vocational and other qualifications regulated by Ofqual.",
+      "url": "https://www.gov.uk/government/statistical-data-sets/vocational-qualifications-dataset"
+    },
+    {
+      "claim": "Certificate counts are rounded, and values below five are censored rather than reported exactly.",
+      "quote": "Certificate numbers are rounded to the nearest 5. If the value is between 1 and 4, it is represented as \u2018Fewer than 5\u2019. True zero is denoted as \u20180\u2019.",
+      "url": "https://www.gov.uk/government/statistical-data-sets/vocational-qualifications-dataset"
+    },
+    {
+      "claim": "The same qualification can appear under multiple recognition numbers, so construction must group by qualification number.",
+      "quote": "The same qualification can be associated with multiple Ofqual recognition numbers.",
+      "url": "https://www.gov.uk/government/statistical-data-sets/vocational-qualifications-dataset"
+    },
+    {
+      "claim": "Apprenticeship end-point assessments are excluded from the dataset.",
+      "quote": "apprenticeship end-point assessments and Apprenticeship Assessment Qualifications",
+      "url": "https://www.gov.uk/government/statistical-data-sets/vocational-qualifications-dataset"
+    },
+    {
+      "claim": "The operational start date is the date the qualification first became available to learners.",
+      "quote": "The date when the qualification first became available to learners as it appears in Ofqual\u2019s Register of Regulated qualifications.",
+      "url": "https://assets.publishing.service.gov.uk/media/6a0dcf6d5c3c79da61662e3c/regulated-qualifications-dataset-Jan-2012-to-present-England-metadata.txt"
+    },
+    {
+      "claim": "Qualification type is a register attribute assigned by the awarding organisation.",
+      "quote": "Type of qualification. Qualification type is assigned on Ofqual\u2019s Register of Regulated Qualifications by the awarding organisation.",
+      "url": "https://assets.publishing.service.gov.uk/media/6a0dcf6d5c3c79da61662e3c/regulated-qualifications-dataset-Jan-2012-to-present-England-metadata.txt"
+    },
+    {
+      "claim": "The CSV preview shows a wide table with metadata columns and categorical values such as qualification type and level.",
+      "quote": "Other vocational qualification | Level 2 | 03 Agriculture, horticulture and animal care",
+      "url": "https://www.gov.uk/csv-preview/6984ba697da3dc19896c7e2d/regulated-qualifications-dataset-Jan-2012-to-present-England.csv"
+    },
+    {
+      "claim": "Observed quarterly columns contain integer certificate counts, zeros, and censored 'Fewer than 5' values.",
+      "quote": "65 | 45 | 65 | 50 | 0",
+      "url": "https://www.gov.uk/csv-preview/6984ba697da3dc19896c7e2d/regulated-qualifications-dataset-Jan-2012-to-present-England.csv"
+    },
+    {
+      "claim": "OGL v3.0 grants a worldwide, royalty-free, perpetual, non-exclusive licence to use the information subject to its conditions.",
+      "quote": "The Licensor grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information subject to the conditions below.",
+      "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    },
+    {
+      "claim": "OGL v3.0 permits copying, publishing, distribution, and transmission of the information.",
+      "quote": "copy, publish, distribute and transmit the Information;",
+      "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    },
+    {
+      "claim": "OGL v3.0 excludes personal data from the licensed information.",
+      "quote": "personal data in the Information;",
+      "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    },
+    {
+      "claim": "OGL v3.0 excludes third-party rights that the provider is not authorised to license.",
+      "quote": "third party rights the Information Provider is not authorised to license;",
+      "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  ],
+  "limitations": [
+    "Current-vintage snapshot: the file is a 2026 extract, and register attributes and recognition numbers may reflect later corrections or mergers. This is retrospective research and does not prove what was operationally available at each historical launch.",
+    "Multiple recognition numbers: the same qualification can appear under more than one recognition number. Grouping by qualification number and treating any row with an integer of 5 or more as positive can overstate or understate the milestone when awards are split across rows.",
+    "Censored counts: values below five are published only as 'Fewer than 5'. The target treats those as below five, so a qualification with two sub-five reporting lines could be classified negative even if its true total reached five.",
+    "No product-market covariates: the file lacks price, centre network, marketing spend, entry requirements, and predecessor-qualification links. The model is limited to register attributes known at launch.",
+    "Scope and geography: the dataset excludes GCSEs, AS and A levels, apprenticeship end-point assessments, and T Levels, and covers England only. Results do not generalise to those qualifications or to Wales, Scotland, or Northern Ireland.",
+    "Start-date quality: operational start dates are planned dates and may be revised. Using only complete post-start quarters avoids a partial first quarter, but late starts and later corrections can still shift the outcome window.",
+    "Licence limits: OGL v3.0 does not cover personal data or third-party rights. Any CC0 dedication applies only to the derived construction; upstream Ofqual data remains OGL v3.0 and requires attribution.",
+    "No metrics are claimed here. Target prevalence, split sizes, and class balance must be measured during construction, not assumed from this selection."
+  ],
+  "reason": "Ofqual publishes a single 22.1 MB CSV of quarterly certificate counts for regulated vocational qualifications in England, with field-level metadata and Open Government Licence v3.0 reuse terms. The file supports a forward, row-local prediction of early take-up for newly accredited qualifications without accounts, personal data, or a multi-agency join.",
+  "source": {
+    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+    "citation": "",
+    "documentation_url": "https://assets.publishing.service.gov.uk/media/6a0dcf6d5c3c79da61662e3c/regulated-qualifications-dataset-Jan-2012-to-present-England-metadata.txt",
+    "license": "Open Government Licence v3.0 (OGL v3.0)",
+    "publisher": "Ofqual (Office of Qualifications and Examinations Regulation)",
+    "redistribution": true,
+    "terms_excerpt": "The Licensor grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information subject to the conditions below.",
+    "terms_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "urls": [
+      "https://assets.publishing.service.gov.uk/media/6afb1e079be17c68c69ca925/regulated-qualifications-dataset-Jan-2012-to-present-England.csv",
+      "https://www.gov.uk/government/statistical-data-sets/vocational-qualifications-dataset"
+    ]
+  },
+  "task": {
+    "decision_user": "An awarding organisation, training provider, or public funding analyst deciding whether to support or prioritise a newly launched vocational qualification.",
+    "features": [
+      {
+        "availability": "Present as Qualification Type in the current extract. The metadata defines it as a register attribute assigned by the awarding organisation; launch-time availability is assumed from the current vintage.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6a0dcf6d5c3c79da61662e3c/regulated-qualifications-dataset-Jan-2012-to-present-England-metadata.txt",
+        "meaning": "Ofqual qualification type, for example QCF, Occupational qualification, Vocationally-related qualification, or Other vocational qualification.",
+        "name": "qualification_type"
+      },
+      {
+        "availability": "Present as Qualification Level in the current extract. Launch-time availability is assumed from the current 2026.3 vintage; current-snapshot evidence is not a full historical availability ledger.",
+        "evidence_url": "https://www.gov.uk/csv-preview/6984ba697da3dc19896c7e2d/regulated-qualifications-dataset-Jan-2012-to-present-England.csv",
+        "meaning": "Ofqual level of the qualification, from Entry level through Level 8.",
+        "name": "qualification_level"
+      },
+      {
+        "availability": "Present as Sector Subject Area Code With Description in the current extract. Launch-time availability is assumed from the current vintage.",
+        "evidence_url": "https://www.gov.uk/csv-preview/6984ba697da3dc19896c7e2d/regulated-qualifications-dataset-Jan-2012-to-present-England.csv",
+        "meaning": "High-level sector subject area code and description, such as 03 Agriculture, horticulture and animal care.",
+        "name": "sector_subject_area"
+      },
+      {
+        "availability": "Present as Sub Sector Subject Area Code With Description in the current extract. Launch-time availability is assumed from the current vintage.",
+        "evidence_url": "https://assets.publishing.service.gov.uk/media/6a0dcf6d5c3c79da61662e3c/regulated-qualifications-dataset-Jan-2012-to-present-England-metadata.txt",
+        "meaning": "Sub-sector subject area code and description within the high-level sector subject area.",
+        "name": "sub_sector_subject_area"
+      },
+      {
+        "availability": "Recognition Number, Acronym, and Name are present in the current extract. The composite uses the lexicographically smallest retained Recognition Number row. Launch-time identity availability is assumed from the current 2026.3 vintage and is not proven by a full-row ledger.",
+        "evidence_url": "https://www.gov.uk/government/statistical-data-sets/vocational-qualifications-dataset",
+        "meaning": "Composite awarding-organisation identity made from Recognition Number, Acronym, and Name. When a qualification has multiple retained recognition-number rows, use the lexicographically smallest Recognition Number row.",
+        "name": "awarding_organisation"
+      }
+    ],
+    "outcome_horizon": "The first eight complete calendar quarters (two years) after the quarter containing the operational start date.",
+    "population": "Vocational and other qualifications regulated by Ofqual in England. The source population has an Operational Start Date from 2012-01-01 through 2024-09-30 and the frozen split policy writes only train starts 2012-01-01 through 2015-12-31, eval starts 2018-01-01 through 2019-12-31, and holdout starts 2022-01-01 through 2024-09-30; starts in 2016-2017 and 2020-2021 are excluded. Retain records with a non-missing Qualification Number, Qualification Type, Qualification Level, Sector Subject Area Code With Description, Sub Sector Subject Area Code With Description, and Recognition Number, and at least one recognition-number row whose eight post-start quarter cells are all non-missing. Collapse multiple retained recognition-number rows to one qualification-number observation. Rows with any blank or Not set in the eight outcome cells are excluded. The publisher states GCSE, AS/A level, apprenticeship end-point assessment, and T Level records are out of scope and not in the file; no additional title-pattern exclusion was applied because no publisher code list for those exclusions was supplied.",
+    "prediction_time": "At the qualification's Operational Start Date, the date Ofqual defines as when it first became available to learners. Only register attributes on that record are inputs; the quarter containing the start date is excluded from the outcome window, and future certificate counts and end dates are not features.",
+    "question": "Will a newly accredited vocational qualification reach a quarterly volume of at least five certificates within its first two years?",
+    "simple_references": "Majority class, always predicting the more common label; awarding-organisation identity; qualification-type and level base rates; sector and sub-sector base rates; and calendar or start-year controls. Persistence is not applicable because a brand-new qualification has no prior certificate history at the decision instant, and predecessor qualifications are not linked in this release.",
+    "split_policy": "Fixed chronological boundaries by operational start date, frozen before any measurement: train 2012-01-01 to 2015-12-31; evaluation 2018-01-01 to 2019-12-31; holdout 2022-01-01 to 2024-09-30. Start dates in 2016-2017 and 2020-2021 are excluded so each split's eight-quarter outcome window ends before the next split begins: train outcomes through 2017 Q4, evaluation outcomes through 2021 Q4, and holdout outcomes through 2026 Q3. No random shuffling; all rows for a qualification number remain in one split.",
+    "target": "Binary: 1 if any recognition-number row for the qualification reports an integer certificate count of 5 or more in any of the first eight complete calendar quarters after the quarter containing the operational start date; 0 if every such cell is '0' or 'Fewer than 5'. Rows with a blank in any of the eight cells are excluded.",
+    "usefulness": "The label is a future market-adoption milestone, not a copied register field: certificate counts and end dates are excluded from the inputs. It separates new qualifications that never reach a modest quarterly volume from those that do, using only design and provider attributes known at launch. That is useful for awarding organisations deciding whether to develop or support a qualification, and for funders or regulators prioritising market monitoring."
+  },
+  "title": "Will a newly accredited Ofqual vocational qualification reach at least five certificates in a quarter within its first two years?",
+  "verdict": "ready"
+}

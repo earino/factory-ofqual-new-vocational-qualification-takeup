@@ -1,0 +1,101 @@
+{
+  "checks": [
+    {
+      "check": "publisher download is a nonempty CSV file",
+      "observed": "selected archive member ofqual-regulated-qualifications-england.csv; bytes 23139811",
+      "expected": "a nonempty local file returned by source_io.fetch from the published Ofqual dataset URL",
+      "passed": true
+    },
+    {
+      "check": "required publisher columns are present under their exact names",
+      "observed": "selected archive member ofqual-regulated-qualifications-england.csv; observed headers Recognition Number | Acronym | Name | Qualification Number | Title | Qualification Type | Qualification Level | Sector Subject Area Code With Description | Sub Sector Subject Area Code With Description | Operational Start Date | Operational End Date | Certification End Date | Country Name | 2026.3 | 2026.2 | 2026.1 | 2025.4 | 2025.3 | 2025.2 | 2025.1 | 2024.4 | 2024.3 | 2024.2 | 2024.1 | 2023.4 | 2023.3 | 2023.2 | 2023.1 | 2022.4 | 2022.3 | 2022.2 | 2022.1 | 2021.4 | 2021.3 | 2021.2 | 2021.1 | 2020.4 | 2020.3 | 2020.2 | 2020.1 | 2019.4 | 2019.3 | 2019.2 | 2019.1 | 2018.4 | 2018.3 | 2018.2 | 2018.1 | 2017.4 | 2017.3 | 2017.2 | 2017.1 | 2016.4 | 2016.3 | 2016.2 | 2016.1 | 2015.4 | 2015.3 | 2015.2 | 2015.1 | 2014.4 | 2014.3 | 2014.2 | 2014.1 | 2013.4 | 2013.3 | 2013.2 | 2013.1 | 2012.4 | 2012.3 | 2012.2 | 2012.1; missing names []",
+      "expected": "all required publisher fields present: ['Recognition Number', 'Acronym', 'Name', 'Qualification Number', 'Qualification Type', 'Qualification Level', 'Sector Subject Area Code With Description', 'Sub Sector Subject Area Code With Description', 'Operational Start Date']",
+      "passed": true
+    },
+    {
+      "check": "quarterly certificate columns cover 2012.1 through 2026.3",
+      "observed": "selected archive member ofqual-regulated-qualifications-england.csv; quarterly column count 59; first quarterly name 2012.1; last quarterly name 2026.3; missing quarterly names []",
+      "expected": "every calendar quarter column from 2012.1 through 2026.3 is present in the header",
+      "passed": true
+    },
+    {
+      "check": "operational start dates in candidate frozen years parse to calendar dates",
+      "observed": "selected archive member ofqual-regulated-qualifications-england.csv; unparsed start dates in candidate years 0; unparsed start dates overall 0; samples []",
+      "expected": "every nonblank Operational Start Date whose first four characters are a frozen candidate year parses as a date",
+      "passed": true
+    },
+    {
+      "check": "launch metadata and recognition identity are complete on retained rows",
+      "observed": "rows inside the frozen windows 20728; retained recognition rows 20728; missing values inside the windows by field {'qualification_number': 0, 'qualification_type': 0, 'qualification_level': 0, 'sector_subject_area': 0, 'sub_sector_subject_area': 0, 'recognition_number': 0}",
+      "expected": "at least one recognition row inside the frozen windows carries Qualification Number, Qualification Type, Qualification Level, Sector Subject Area Code With Description, Sub Sector Subject Area Code With Description and Recognition Number",
+      "passed": true
+    },
+    {
+      "check": "every retained start quarter has all eight post-start quarter columns",
+      "observed": "selected archive member ofqual-regulated-qualifications-england.csv; missing horizon quarter names []; observed headers Recognition Number | Acronym | Name | Qualification Number | Title | Qualification Type | Qualification Level | Sector Subject Area Code With Description | Sub Sector Subject Area Code With Description | Operational Start Date | Operational End Date | Certification End Date | Country Name | 2026.3 | 2026.2 | 2026.1 | 2025.4 | 2025.3 | 2025.2 | 2025.1 | 2024.4 | 2024.3 | 2024.2 | 2024.1 | 2023.4 | 2023.3 | 2023.2 | 2023.1 | 2022.4 | 2022.3 | 2022.2 | 2022.1 | 2021.4 | 2021.3 | 2021.2 | 2021.1 | 2020.4 | 2020.3 | 2020.2 | 2020.1 | 2019.4 | 2019.3 | 2019.2 | 2019.1 | 2018.4 | 2018.3 | 2018.2 | 2018.1 | 2017.4 | 2017.3 | 2017.2 | 2017.1 | 2016.4 | 2016.3 | 2016.2 | 2016.1 | 2015.4 | 2015.3 | 2015.2 | 2015.1 | 2014.4 | 2014.3 | 2014.2 | 2014.1 | 2013.4 | 2013.3 | 2013.2 | 2013.1 | 2012.4 | 2012.3 | 2012.2 | 2012.1",
+      "expected": "the eight complete quarters after each retained start quarter all exist in the header",
+      "passed": true
+    },
+    {
+      "check": "retained recognition rows have a complete eight-quarter outcome window",
+      "observed": "candidate recognition rows 20728; kept recognition rows 20728; dropped for a blank or Not set outcome cell 0",
+      "expected": "at least one recognition row inside the frozen windows has all eight post-start quarterly cells populated",
+      "passed": true
+    },
+    {
+      "check": "populated outcome cells of retained rows use the published certificate-count forms",
+      "observed": "invalid populated cells 0; samples []",
+      "expected": "each populated cell is a nonnegative whole certificate count, or the published censored token Fewer than 5",
+      "passed": true
+    },
+    {
+      "check": "certificate-count unit and five-certificate threshold frame",
+      "observed": "retained cells 165824; zero counts 122349; censored Fewer than 5 cells 10301; counts at or above five 33174; whole counts from one to four 0; count examples ['    25', '     55', '    25', '     15', '     40']; censored examples ['Fewer than 5', 'Fewer than 5', 'Fewer than 5', 'Fewer than 5', 'Fewer than 5']",
+      "expected": "published quarterly values are certificate counts rounded to the nearest five, where 0 is a true zero, Fewer than 5 covers one to four certificates, and any whole count of at least five certificates per quarter meets the frozen threshold",
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "each qualification number is assigned to exactly one frozen split window",
+      "observed": "retained qualification numbers 18573; recognition rows dropped because their start fell in a different frozen window than the qualification anchor 0; qualifications with more than one window 0",
+      "expected": "after anchoring on the earliest retained start date, every remaining recognition row lies in the same frozen split window as its qualification number",
+      "passed": true
+    },
+    {
+      "check": "qualification number is a unique stable row identifier",
+      "observed": "constructed rows 18573; duplicate qualification numbers 0",
+      "expected": "zero duplicate qualification_number values after collapsing recognition rows",
+      "passed": true
+    },
+    {
+      "check": "declared feature columns are populated on every constructed row",
+      "observed": "missing value counts {'qualification_type': 0, 'qualification_level': 0, 'sector_subject_area': 0, 'sub_sector_subject_area': 0, 'awarding_organisation': 0}; empty string counts {'qualification_type': 0, 'qualification_level': 0, 'sector_subject_area': 0, 'sub_sector_subject_area': 0, 'awarding_organisation': 0}",
+      "expected": "each of the five declared features has a non-empty value on every constructed row",
+      "passed": true
+    },
+    {
+      "check": "target column is binary and never an unknown outcome",
+      "observed": "target values [0, 1]; target counts {0: 9621, 1: 8952}; rows 18573",
+      "expected": "only the values 0 and 1 appear and every constructed row carries one of them",
+      "passed": true
+    },
+    {
+      "check": "constructed table carries exactly the declared columns",
+      "observed": "constructed columns ['qualification_number', 'qualification_type', 'qualification_level', 'sector_subject_area', 'sub_sector_subject_area', 'awarding_organisation', 'start_date', 'target']",
+      "expected": "exact declared column order ['qualification_number', 'qualification_type', 'qualification_level', 'sector_subject_area', 'sub_sector_subject_area', 'awarding_organisation', 'start_date', 'target']",
+      "passed": true
+    },
+    {
+      "check": "written split files are nonempty, keep the declared columns and respect the frozen windows",
+      "observed": "split statistics {'train': {'path': 'public/train.csv', 'rows': 13407, 'positives': 6557, 'min_start_date': '2012-01-01', 'max_start_date': '2015-12-01', 'columns_match': True, 'inside_window': True}, 'eval': {'path': 'public/eval.csv', 'rows': 2550, 'positives': 1352, 'min_start_date': '2018-01-01', 'max_start_date': '2019-12-31', 'columns_match': True, 'inside_window': True}, 'holdout': {'path': 'private/holdout.csv', 'rows': 2616, 'positives': 1043, 'min_start_date': '2022-01-01', 'max_start_date': '2024-09-30', 'columns_match': True, 'inside_window': True}}",
+      "expected": "each of public/train.csv, public/eval.csv and private/holdout.csv has at least one row, the exact declared columns, and start dates inside its half-open window",
+      "passed": true
+    },
+    {
+      "check": "qualification numbers do not straddle the frozen splits",
+      "observed": "identifier overlaps between written splits {'train_eval': 0, 'train_holdout': 0, 'eval_holdout': 0}",
+      "expected": "no qualification number appears in more than one written split",
+      "passed": true
+    }
+  ]
+}

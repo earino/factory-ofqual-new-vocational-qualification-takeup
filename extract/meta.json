@@ -1,0 +1,44 @@
+{
+  "name": "ofqual-new-vocational-qualification-takeup",
+  "description": "Will a newly accredited vocational qualification reach a quarterly volume of at least five certificates within its first two years?",
+  "target": "target",
+  "positive_label": 1,
+  "id_columns": [
+    "qualification_number"
+  ],
+  "columns": [
+    "qualification_number",
+    "qualification_type",
+    "qualification_level",
+    "sector_subject_area",
+    "sub_sector_subject_area",
+    "awarding_organisation",
+    "start_date",
+    "target"
+  ],
+  "rows": {
+    "train": 13407,
+    "eval": 2550,
+    "holdout": 2616
+  },
+  "positive_rate": {
+    "train": 0.48907287238009994,
+    "eval": 0.5301960784313725,
+    "holdout": 0.39870030581039756
+  },
+  "split": {
+    "train": {
+      "start": "2012-01-01T00:00:00.000",
+      "end": "2016-01-01T00:00:00.000"
+    },
+    "eval": {
+      "start": "2018-01-01T00:00:00.000",
+      "end": "2020-01-01T00:00:00.000"
+    },
+    "holdout": {
+      "start": "2022-01-01T00:00:00.000",
+      "end": "2024-10-01T00:00:00.000"
+    }
+  },
+  "split_description": "Fixed chronological boundaries by operational start date, frozen before any measurement: train 2012-01-01 to 2015-12-31; evaluation 2018-01-01 to 2019-12-31; holdout 2022-01-01 to 2024-09-30. Start dates in 2016-2017 and 2020-2021 are excluded so each split's eight-quarter outcome window ends before the next split begins: train outcomes through 2017 Q4, evaluation outcomes through 2021 Q4, and holdout outcomes through 2026 Q3. No random shuffling; all rows for a qualification number remain in one split."
+}
